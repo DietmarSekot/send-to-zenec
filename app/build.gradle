@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'at.zenec.sendto'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'at.zenec.sendto.interim'
+        minSdk 33
+        targetSdk 36
+        versionCode 4
+        versionName '0.2'
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+}
