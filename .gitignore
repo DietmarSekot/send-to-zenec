@@ -1,0 +1,33 @@
+# Local Android/Gradle state
+.gradle/
+**/build/
+.idea/
+*.iml
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+# Signing keys, credentials and local config
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.env
+.env*
+**/keystore.properties
+**/key.properties
+**/secrets.properties
+**/password
+.sendtozenec-interim-signing/
+# Personal diagnostic data
+*.hci
+*.btsnoop
+*.pcap
+*.pcapng
+*.log
+bugreport*
+# Release artifacts: upload as GitHub Release assets instead
+*.apk
+*.aab
+*.idsig
