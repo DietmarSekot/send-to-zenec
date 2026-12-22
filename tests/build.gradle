@@ -1,0 +1,23 @@
+plugins { id 'java' }
+repositories { mavenCentral() }
+dependencies { implementation 'org.json:json:20240303' }
+java { sourceCompatibility = JavaVersion.VERSION_1_8; targetCompatibility = JavaVersion.VERSION_1_8 }
+sourceSets {
+    main {
+        java {
+            srcDirs = ['.', '../app/src/main/java']
+            include '*Test.java'
+            include 'at/zenec/sendto/Destination.java', 'at/zenec/sendto/GoogleMapsPage.java',
+                    'at/zenec/sendto/LinkResolver.java', 'at/zenec/sendto/Protocol.java',
+                    'at/zenec/sendto/SharePolicy.java', 'at/zenec/sendto/TargetImport.java'
+        }
+    }
+}
+['ProtocolTest','ImportTest','MapsResolutionTest','SharePolicyTest'].each { testName ->
+    tasks.register("run${testName}", JavaExec) {
+        dependsOn tasks.named('classes')
+        classpath = sourceSets.main.runtimeClasspath
+        mainClass = "at.zenec.sendto.${testName}"
+    }
+    tasks.named('check') { dependsOn tasks.named("run${testName}") }
+}
