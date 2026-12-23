@@ -47,6 +47,8 @@ Java, native Android-UI, Android SDK 36 (minSdk 33), keine eingebundene externe 
 
 - [Build und Tests](docs/BUILD.md)
 - [Technische Architektur](docs/TECHNIK.md)
+- [Schnittstellenspezifikation v0.2 mit Beispieldaten und Ablaufdiagrammen (Markdown)](docs/SendToZENEC_0.2_Schnittstellenspezifikation.md)
+- [Schnittstellenspezifikation v0.2 (PDF)](docs/SendToZENEC_0.2_Schnittstellenspezifikation.pdf)
 - [Mitwirken](CONTRIBUTING.md)
 - [Datenschutz](PRIVACY.md)
 - [Versionsverlauf](CHANGELOG.md)
