@@ -6,6 +6,8 @@ Android-App zur direkten Übertragung eines Navigationsziels an ein kompatibles 
 
 [Installation](docs/INSTALLATION.md) · [Schritt-für-Schritt-Bedienung](docs/BEDIENUNG.md) · [Troubleshooting](docs/FEHLERBEHEBUNG.md) · [English overview](docs/ENGLISH.md) · [Mitentwickeln](CONTRIBUTING.md)
 
+**[Bebildertes Benutzerhandbuch (PDF, 10 Seiten)](docs/SendToZENEC_0.2_Benutzerhandbuch.pdf)** – Installation, Ersteinrichtung, Zielübertragung und Fehlerbehebung Schritt für Schritt.
+
 ## Warum diese App?
 
 Viele Stellplatz- und Karten-Apps teilen Ziele mit Android-Navigationsapps. Send to ZENEC nimmt die Zielangabe entgegen, bereitet sie auf und überträgt Name, Koordinaten und – sofern vorhanden – Adresse direkt an das Navigationsgerät. Weitere Quell-Apps können über standardisierte Android-Intents unterstützt werden.
